@@ -1,0 +1,11 @@
+# Build outputs
+dist/
+.vscode/
+
+# ufbt local artifacts (downloaded SDK + toolchain live in ~/.ufbt globally)
+.ufbt/
+
+# Editor scratch
+*.swp
+*~
+.DS_Store
